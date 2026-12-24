@@ -63,7 +63,7 @@ paragraph, or drop a component to fit.
 - Contested or missing evidence: teach the disagreement; never resolve what the literature has not.
 - Citations in the exact form of the map's appendix; anything marked reported says "reported";
   practitioner models say "practitioner model".
-- NEVER "draw" or "draws"; say the mechanism.
+- Describe chance in plain words; say the mechanism.
 - Default to the English word. Any non-English term carries its English in brackets.
 - No named real employers, no salary or pay figures, no "hire me" advice tied to a real company.
 - Running cases are FICTIONAL: label "Constructed Fernhollow Freight example" (in a figure note,
